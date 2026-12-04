@@ -39,4 +39,19 @@
 | **Development Tools** | [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)](https://code.visualstudio.com/docs) [![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square)](https://visualstudio.microsoft.com/) [![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)](https://docs.anaconda.com/) [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/) |
 | **Collaboration & Design** | [![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)](https://www.atlassian.com/software/jira) [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/) [![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square)](https://www.adobe.com/products/photoshop.html) |
 
+
+
+---
+
+## Certifications
+
+| Certification | Issuing Organization | Date |
+| :--- | :--- | :---: |
+| **[Engineer Information Processing](https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=1320)** | HRD Korea | 2020.12 |
+| **[Engineer Information Communication](https://www.q-net.or.kr/crf005.do?id=crf00505&jmCd=1192)** | KCA | 2020.08 |
+| **[Linux Master, Level 2](https://www.ihd.or.kr/introducesubject1.do)** | KAIT | 2019.04 |
+| **[Graphic Technology Qualification (GTQ), Level 1](https://license.kpc.or.kr/nasec/qlfint/qlfint/selectGtqinfomg.do?pageKind=announcement_gtq)** | KPC | 2018.06 |
+| **[Computer Specialist in Spreadsheet & Database, Level 2](https://license.korcham.net/co/examguide.do?cd=0103&mm=202)** | KCCI | 2016.11 |
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3B66BC&height=100&section=footer" width="100%" />
