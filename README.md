@@ -48,11 +48,11 @@
 
 | Certification | Issuing Organization | Date |
 | :--- | :--- | :---: |
-| **[Engineer Information Processing](https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=1320)** | HRD Korea | 2020.12 |
-| **[Engineer Information Communication](https://www.cq.or.kr/qh_quagm01_003.do)** | KCA | 2020.08 |
-| **[Linux Master, Level 2](https://www.ihd.or.kr/introducesubject1.do)** | KAIT | 2019.04 |
-| **[Graphic Technology Qualification (GTQ), Level 1](https://license.kpc.or.kr/nasec/qlfint/qlfint/selectGtqinfomg.do?pageKind=announcement_gtq)** | KPC | 2018.06 |
-| **[Computer Specialist in Spreadsheet & Database, Level 2](https://license.korcham.net/co/examguide.do?cd=0103&mm=202)** | KCCI | 2016.11 |
+| **[Engineer Information Processing](https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=1320)** | [HRD Korea](https://www.hrdkorea.or.kr/) | 2020.12 |
+| **[Engineer Information Communication](https://www.cq.or.kr/qh_quagm01_003.do)** | [KCA](https://www.kca.kr/) | 2020.08 |
+| **[Linux Master, Level 2](https://www.ihd.or.kr/introducesubject1.do)** | [KAIT](https://www.kait.or.kr/) | 2019.04 |
+| **[Graphic Technology Qualification (GTQ), Level 1](https://license.kpc.or.kr/nasec/qlfint/qlfint/selectGtqinfomg.do?pageKind=announcement_gtq)** | [KPC](https://www.kpc.or.kr/) | 2018.06 |
+| **[Computer Specialist in Spreadsheet & Database, Level 2](https://license.korcham.net/co/examguide.do?cd=0103&mm=202)** | [KCCI](https://www.korcham.net/) | 2016.11 |
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3B66BC&height=100&section=footer" width="100%" />
