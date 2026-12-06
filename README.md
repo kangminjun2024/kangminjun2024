@@ -19,9 +19,9 @@
 
 | Degree | Institution | Date |
 | :--- | :--- | :---: |
-| **Doctoral Program in Digital Healthcare** | Yonsei University College of Medicine | 2027.03 -  |
-| **Master's Degree in Digital Healthcare** | Yonsei University College of Medicine | 2021.09 - 2024.02 |
-| **Bachelor's Degree in Multimedia** | Yonsei University Mirae Education Center | 2011.03 - 2017.02 |
+| **Doctoral Program in [Digital Healthcare](https://medicine.yonsei.ac.kr/medicine/education/graduate/gn-mra.do)** | Yonsei University College of Medicine | 2027.03 - |
+| **Master's Degree in [Digital Healthcare](https://medicine.yonsei.ac.kr/medicine/education/graduate/gn-mra.do)** | Yonsei University College of Medicine | 2021.09 - 2024.02 |
+| **Bachelor's Degree in [Multimedia](https://go.yonsei.ac.kr/fro_end/html/main/)** | Yonsei University Mirae Education Center | 2011.03 - 2017.02 |
 
 ---
 
